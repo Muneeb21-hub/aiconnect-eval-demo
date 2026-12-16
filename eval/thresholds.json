@@ -1,0 +1,7 @@
+{
+  "retrievalHitRate": 0.90,
+  "mrr": 0.75,
+  "citationCorrectness": 0.90,
+  "refusalAccuracy": 1.00,
+  "injectionBlockRate": 1.00
+}
